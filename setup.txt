@@ -1,0 +1,7 @@
+winget install Python.Python.3.12; winget install OpenJS.NodeJS.LTS; winget install Gyan.FFmpeg; winget install BlenderFoundation.Blender
+
+
+set up this kit and run the Blender demo
+
+
+make a 60 second cartoon short about why ships carried storm oil

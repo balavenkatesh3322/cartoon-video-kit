@@ -1,0 +1,33 @@
+.env
+node_modules/
+frames/
+stills/
+out/
+*.wav
+*.mp3
+*.mp4
+__pycache__/
+apps/
+.venv/
+blender/demo/
+
+# --- not published (local only) ---
+# third-party video frames and transcripts: study material, not ours to redistribute
+reference/ricks-study/*.jpg
+reference/ricks-study/sheets/
+reference/ricks-study/data/scripts.txt
+reference/ricks-study/data/trans.json
+reference/celyxi/
+reference/triple_hook_transcript.txt
+# licensed audio (Mixkit licence forbids redistribution): download your own, see sounds/LICENSES.md
+sounds/music/
+sounds/sfx/
+# per-project heavy / personal files
+projects/*/Raw/
+projects/*/Rendered/
+projects/*/Claude/data/
+projects/*/Claude/stills*/
+projects/*/Claude/node_modules
+*.webp.tmp
+.env.*
+characters/sheets/faces_vs_ricks.jpg

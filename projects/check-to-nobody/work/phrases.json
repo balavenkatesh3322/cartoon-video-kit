@@ -1,0 +1,345 @@
+{
+ "duration": 62.838375,
+ "frames30": 1885,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.602042
+  ],
+  [
+   1.729896,
+   2.964104
+  ],
+  [
+   3.231625,
+   4.806708
+  ],
+  [
+   5.137562,
+   5.917979
+  ],
+  [
+   6.215292,
+   8.399396
+  ],
+  [
+   8.737792,
+   10.018292
+  ],
+  [
+   10.299667,
+   12.715104
+  ],
+  [
+   12.916583,
+   13.286333
+  ],
+  [
+   13.660229,
+   15.513063
+  ],
+  [
+   15.772167,
+   17.461292
+  ],
+  [
+   17.790083,
+   18.886958
+  ],
+  [
+   19.167458,
+   19.271812
+  ],
+  [
+   19.63575,
+   20.933229
+  ],
+  [
+   21.2495,
+   21.657625
+  ],
+  [
+   21.897833,
+   24.558479
+  ],
+  [
+   24.87175,
+   27.724917
+  ],
+  [
+   28.068437,
+   28.822458
+  ],
+  [
+   29.124229,
+   30.524188
+  ],
+  [
+   30.836063,
+   32.593146
+  ],
+  [
+   32.892354,
+   34.381875
+  ],
+  [
+   35.314958,
+   35.459083
+  ],
+  [
+   35.739208,
+   36.980375
+  ],
+  [
+   37.342417,
+   39.121229
+  ],
+  [
+   39.441146,
+   39.838479
+  ],
+  [
+   40.123333,
+   41.784771
+  ],
+  [
+   42.062896,
+   43.945729
+  ],
+  [
+   44.084083,
+   45.322729
+  ],
+  [
+   45.640563,
+   47.403083
+  ],
+  [
+   47.693146,
+   48.335292
+  ],
+  [
+   48.517021,
+   49.136333
+  ],
+  [
+   49.508979,
+   52.711792
+  ],
+  [
+   52.961188,
+   54.014146
+  ],
+  [
+   54.362417,
+   55.672875
+  ],
+  [
+   55.9005,
+   57.872604
+  ],
+  [
+   58.193104,
+   58.393104
+  ],
+  [
+   58.578667,
+   59.299812
+  ],
+  [
+   59.559875,
+   60.765729
+  ],
+  [
+   60.976292,
+   61.857458
+  ],
+  [
+   62.002625,
+   62.838375
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "A man hands two students a check for $100 ,000,",
+   "s": 0.0,
+   "e": 2.58
+  },
+  {
+   "text": "made out to a company that doesn't exist.",
+   "s": 3.08,
+   "e": 4.68
+  },
+  {
+   "text": "They can't cash it.",
+   "s": 5.18,
+   "e": 5.9
+  },
+  {
+   "text": "It becomes a billion dollars.",
+   "s": 6.18,
+   "e": 8.08
+  },
+  {
+   "text": "You see,",
+   "s": 8.72,
+   "e": 8.94
+  },
+  {
+   "text": "in 1998,",
+   "s": 9.12,
+   "e": 9.74
+  },
+  {
+   "text": "Larry and Sergey run a search engine from a Stanford dorm,",
+   "s": 10.26,
+   "e": 12.52
+  },
+  {
+   "text": "broke.",
+   "s": 12.86,
+   "e": 13.06
+  },
+  {
+   "text": "They max out credit cards on hard drives,",
+   "s": 13.66,
+   "e": 15.26
+  },
+  {
+   "text": "and so the computers need bunk beds.",
+   "s": 15.62,
+   "e": 17.22
+  },
+  {
+   "text": "Another search engine?",
+   "s": 17.8,
+   "e": 18.46
+  },
+  {
+   "text": "Like,",
+   "s": 18.76,
+   "e": 18.82
+  },
+  {
+   "text": "just ask a librarian.",
+   "s": 19.08,
+   "e": 20.6
+  },
+  {
+   "text": "Then,",
+   "s": 21.34,
+   "e": 21.48
+  },
+  {
+   "text": "on a Palo Alto porch,",
+   "s": 21.74,
+   "e": 22.84
+  },
+  {
+   "text": "they show an investor named Andy.",
+   "s": 23.04,
+   "e": 24.32
+  },
+  {
+   "text": "He sprints to his car and writes a check to Google Incorporated.",
+   "s": 24.9,
+   "e": 27.56
+  },
+  {
+   "text": "One problem.",
+   "s": 28.06,
+   "e": 28.62
+  },
+  {
+   "text": "There is no Google Incorporated.",
+   "s": 28.62,
+   "e": 30.36
+  },
+  {
+   "text": "The check sits in a drawer for weeks.",
+   "s": 30.78,
+   "e": 32.3
+  },
+  {
+   "text": "The most expensive bookmark on Earth.",
+   "s": 32.86,
+   "e": 34.38
+  },
+  {
+   "text": "Wait,",
+   "s": 35.14,
+   "e": 35.38
+  },
+  {
+   "text": "so how do they cash it?",
+   "s": 35.64,
+   "e": 36.94
+  },
+  {
+   "text": "They make the company exist.",
+   "s": 37.34,
+   "e": 38.78
+  },
+  {
+   "text": "You see,",
+   "s": 39.46,
+   "e": 39.64
+  },
+  {
+   "text": "that's how startups raise money.",
+   "s": 40.14,
+   "e": 41.68
+  },
+  {
+   "text": "Founders slice the company like a pizza and sell slices for cash.",
+   "s": 42.0,
+   "e": 45.22
+  },
+  {
+   "text": "Andy's check buys one slice.",
+   "s": 45.8,
+   "e": 47.12
+  },
+  {
+   "text": "That's called seed money.",
+   "s": 47.74,
+   "e": 48.98
+  },
+  {
+   "text": "Then two big firms pay $25 million for more slices.",
+   "s": 49.6,
+   "e": 52.44
+  },
+  {
+   "text": "That's called Series A.",
+   "s": 52.96,
+   "e": 53.9
+  },
+  {
+   "text": "Andy's slice gets thinner,",
+   "s": 54.36,
+   "e": 55.52
+  },
+  {
+   "text": "but the pizza grows to the size of a planet.",
+   "s": 55.86,
+   "e": 57.7
+  },
+  {
+   "text": "That thin slice?",
+   "s": 57.7,
+   "e": 58.94
+  },
+  {
+   "text": "Over $1 billion.",
+   "s": 59.6,
+   "e": 60.18
+  },
+  {
+   "text": "Bought with a check made out to nobody.",
+   "s": 61.14,
+   "e": 62.74
+  }
+ ]
+}

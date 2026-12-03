@@ -1,0 +1,22 @@
+# The $100,000 Check Made Out to a Company That Didn't Exist
+# Chatterbox format: one line = one emotion tag; blank line = paragraph pause; {shown|spoken}
+[energetic] A man hands two students a check for {$100,000|a hundred thousand dollars}... made out to a company that doesn't exist.
+[dramatic] They can't even cash it. And it turns into over a billion dollars.
+
+[curious] You see, it's {1998|nineteen ninety eight}. Larry and Sergey run a search engine out of a Stanford dorm, with zero dollars.
+[expressive] They max out their credit cards on hard drives. The room is so stuffed, the computers need bunk beds.
+[serious] They try to sell it for under a million. Nobody buys.
+[expressive] "Another search engine? There are twenty already!" "Search? Just ask a librarian!"
+
+[energetic] Then one morning, on a porch in Palo Alto, they show it to an investor named Andy.
+[excited] He watches the demo, sprints to his car, and writes a check to {Google Inc.|Google Incorporated}.
+[serious] One problem. There is no {Google Inc.|Google Incorporated}.
+[whisper] So the check sits in a drawer for weeks, the most expensive bookmark on Earth.
+[curious] Wait, how do you cash a check for a company that doesn't exist?
+[energetic] You don't. You make the company exist.
+
+[warm] You see, that's how startups raise money. Founders slice the company like an unbaked pizza, and sell slices for cash.
+[curious] Andy's check buys one slice. That's seed money.
+[energetic] Months later, two big firms pay {$25 million|twenty five million dollars} for more slices. That's Series A.
+[warm] Every round, Andy's slice gets thinner, but the pizza grows to the size of a planet.
+[excited] And that thin slice? It's worth over a billion dollars... bought with a check made out to nobody.
